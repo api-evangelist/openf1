@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-OpenF1 is a free and open-source API providing real-time and historical Formula 1 data including car telemetry, lap timings, race control messages, weather, pit stops, team radio, and championship standings.
+OpenF1 is a free and open-source API that delivers comprehensive real-time and historical Formula 1 data. It covers car telemetry, lap timings, race control messages, weather conditions, pit stop details, team radio communications, and championship standings. The service is community‑driven, providing developers with reliable access to motorsport information for building applications, analytics, and fan experiences across the sport’s global audience.
 
 **Areas:** Formula 1 · Motorsports · Telemetry · Real-Time · Sports
 
@@ -94,7 +94,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openf1 Agentic Access](https://apis.io/agentic-access/openf1/openf1-agentic-access/)
+- [OpenF1 Agentic Access](https://apis.io/agentic-access/openf1/openf1-agentic-access/)
 
 #### JSON Schema (4)
 
@@ -128,57 +128,57 @@ Postman and Open Collection request collections.
 - [OpenF1 Drivers Telemetry API](https://apis.io/collections/openf1/open-openf1-telemetry-api/)
 - [OpenF1 Drivers Weather API](https://apis.io/collections/openf1/open-openf1-weather-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [OpenF1 — jsonschema rules](https://apis.io/rules/openf1/openf1-jsonschema-spectral-rules/)
+- [OpenF1 API Rules](https://apis.io/rules/openf1/openf1-rules/)
 
 #### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openf1 Domain Security](https://apis.io/security/openf1/openf1-domain-security/)
+- [OpenF1 Domain Security](https://apis.io/security/openf1/openf1-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Openf1 Plans Pricing](https://apis.io/plans/openf1/openf1-plans-pricing/)
+- [OpenF1 Plans Pricing](https://apis.io/plans/openf1/openf1-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openf1 Rate Limits](https://apis.io/rate-limits/openf1/openf1-rate-limits/)
+- [OpenF1 Rate Limits](https://apis.io/rate-limits/openf1/openf1-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openf1 Finops](https://apis.io/finops/openf1/openf1-finops/)
+- [OpenF1 Finops](https://apis.io/finops/openf1/openf1-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://openf1.org)
-- [Documentation](https://openf1.org/)
 
 ## API Evangelist rating
 
-**Kin Score 27.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 27.2** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 50.9 |
+| Contract quality | 57.4 |
 | Contract governance | 9.8 |
-| Operational transparency | 28.9 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 9.5 |
-| Access clarity | 7.9 |
+| Access clarity | 6.4 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 18.6** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,8 +201,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/openf1/](https://apis.io/providers/openf1/).
 
