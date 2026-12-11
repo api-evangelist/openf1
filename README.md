@@ -72,7 +72,7 @@ OpenF1 is a free and open-source API that delivers comprehensive real-time and h
 
 Everything profiled for OpenF1 is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/openf1/](https://apis.io/providers/openf1/)** — or go straight to one of the APIs or properties below.
 
-### APIs (11)
+### APIs (19)
 
 - [OpenF1 Drivers API](https://apis.io/apis/openf1/openf1-drivers-api/) — The Drivers API from OpenF1 — 1 operation(s) for drivers.
 - [OpenF1 Laps API](https://apis.io/apis/openf1/openf1-laps-api/) — The Laps API from OpenF1 — 1 operation(s) for laps.
@@ -85,6 +85,14 @@ Everything profiled for OpenF1 is published on APIs.io rather than in this repos
 - [OpenF1 TeamRadio API](https://apis.io/apis/openf1/openf1-teamradio-api/) — The TeamRadio API from OpenF1 — 1 operation(s) for teamradio.
 - [OpenF1 Telemetry API](https://apis.io/apis/openf1/openf1-telemetry-api/) — The Telemetry API from OpenF1 — 2 operation(s) for telemetry.
 - [OpenF1 Weather API](https://apis.io/apis/openf1/openf1-weather-api/) — The Weather API from OpenF1 — 1 operation(s) for weather.
+- [OpenF1 Fast API](https://apis.io/apis/openf1/openf1-fastapi-api/) — The FastAPI API from OpenF1, for fastapi.
+- [OpenF1 Metrics API](https://apis.io/apis/openf1/openf1-metrics-api/) — The Metrics API from OpenF1, for metrics.
+- [OpenF1 Mqtt API](https://apis.io/apis/openf1/openf1-mqtt-api/) — The Mqtt API from OpenF1, for mqtt.
+- [OpenF1 Race Lap API](https://apis.io/apis/openf1/openf1-race-lap-api/) — The Race Lap API from OpenF1, for race lap.
+- [OpenF1 Stripe API](https://apis.io/apis/openf1/openf1-stripe-api/) — The Stripe API from OpenF1, for stripe.
+- [OpenF1 Subscription Cancel API](https://apis.io/apis/openf1/openf1-subscription-cancel-api/) — The Subscription Cancel API from OpenF1, for subscription cancel.
+- [OpenF1 Subscription Success API](https://apis.io/apis/openf1/openf1-subscription-success-api/) — The Subscription Success API from OpenF1, for subscription success.
+- [OpenF1 Token API](https://apis.io/apis/openf1/openf1-token-api/) — The Token API from OpenF1, for token.
 
 ### Published properties
 
